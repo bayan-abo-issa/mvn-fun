@@ -1,0 +1,5 @@
+-------------------------------------------------------------------------------
+Test set: de.factorizer.AppTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.02 s - in de.factorizer.AppTest
+de.factorizer.AppTest.shouldAnswerWithTrue  Time elapsed: 0.011 s

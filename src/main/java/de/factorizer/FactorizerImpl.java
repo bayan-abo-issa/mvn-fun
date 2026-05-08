@@ -1,4 +1,4 @@
-package com.mycompany.app;
+package de.factorizer;
 
 import java.util.List;
 import java.util.stream.Stream;
@@ -50,8 +50,12 @@ class FactorizerImpl implements Factorizer {
 
     @Override
     public List<Long> factorize(Long n) {
+
         List<Long> factors = new java.util.ArrayList<>();
 
+        if (n < 0) {
+        throw new IllegalArgumentException("illegal negative parameter: n");
+    }
     if (n == null || n <= 1) {
     return factors;
 }
