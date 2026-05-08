@@ -1,0 +1,12 @@
+-------------------------------------------------------------------------------
+Test set: de.factorizer.FactorizerTests
+-------------------------------------------------------------------------------
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.433 s - in de.factorizer.FactorizerTests
+de.factorizer.FactorizerTests.test102_factorize_case_n_is_2  Time elapsed: 0.001 s
+de.factorizer.FactorizerTests.test103_factorize_case_n_is_3  Time elapsed: 0 s
+de.factorizer.FactorizerTests.test112_factorize_case_n_is_12  Time elapsed: 0.002 s
+de.factorizer.FactorizerTests.test400_factorize_exception_cases  Time elapsed: 0.002 s
+de.factorizer.FactorizerTests.test100_factorize_case_n_is_0  Time elapsed: 0 s
+de.factorizer.FactorizerTests.test300_factorize_corner_cases  Time elapsed: 1.354 s
+de.factorizer.FactorizerTests.test101_factorize_case_n_is_1  Time elapsed: 0.001 s
+de.factorizer.FactorizerTests.test200_factorize_other_regular_cases  Time elapsed: 0.068 s
